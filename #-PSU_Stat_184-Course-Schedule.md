@@ -1,6 +1,3 @@
-# PSU_Stat_184 Course Schedule 
-
-## Course Schedule
 Schedule is subject to change as the semester progresses. Check back frequently for updates.
 
 ## General Guidelines:
@@ -8,11 +5,11 @@ Schedule is subject to change as the semester progresses. Check back frequently 
 Homework is due at the beginning of the next Wednesday's class at 10:10am, unless otherwise stated.
 “DC” is short for Data Computing, the course textbook
 
-Week 1: August 24
-Introductions
-Syllabus
-R & RStudio
-Homework:
+# Week 1: August 24
+* Introductions
+* Syllabus
+* R & RStudio
+## Homework:
 DC chapter 1 & 2 reading quiz on Canvas
 Beginning of semester survey (linked here; Due at NOON on Tues 8/30)
 datacamp.com Exercises:
