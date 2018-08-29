@@ -20,6 +20,7 @@ Upload the screenshot to Canvas in the Homework folder.
 * Packages
 * Importing Files
 * Tidy Data
+* Work in groups to reformat [HeightData](https://www.macalester.edu/~kaplan/ISM/FIGURES/galton-notebook-excerpt.jpg) in tidy data format. 
 ### Homework:
 * DC chapter 3 & 4,  reading quiz on Canvas
-* Upload results from in class activity [ActiveDuty_MaritalStatus](https://docs.google.com/spreadsheets/d/1Ow6Cm4z-Z1Yybk3i352msulYCEDOUaOghmo9ALajyHo/edit#gid=1811988794)
+* Upload results from class activity [ActiveDuty_MaritalStatus](https://docs.google.com/spreadsheets/d/1Ow6Cm4z-Z1Yybk3i352msulYCEDOUaOghmo9ALajyHo/edit#gid=1811988794)
