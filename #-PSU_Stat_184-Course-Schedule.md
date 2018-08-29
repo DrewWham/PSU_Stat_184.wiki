@@ -15,3 +15,11 @@ Homework is due at the beginning of the next Wednesday's class at 10:10am, unles
 * DC chapter 1 & 2 reading quiz on Canvas
 * datacamp.com Exercises:Go to www.datacamp.com, Click “Start Learning R”, Choose the “Introduction to R” Course Create an account using your “abc123@ psu.edu” email, Complete the first module “Intro to Basics”, Upload a screenshot showing evidence of your progress, In the upper right of the datacamp webpage, click your name >> click “My Profile”, Capture a screenshot that shows your Name, XP Earned, and Exercises Aced like this example
 Upload the screenshot to Canvas in the Homework folder.
+
+### Week 2: August 29
+* Packages
+* Importing Files
+* Tidy Data
+### Homework:
+* DC chapter 3 & 4,  reading quiz on Canvas
+* Upload results from in class activity (ActiveDuty_MaritalStatus)[https://docs.google.com/spreadsheets/d/1Ow6Cm4z-Z1Yybk3i352msulYCEDOUaOghmo9ALajyHo/edit#gid=1811988794]
