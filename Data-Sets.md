@@ -12,9 +12,7 @@ Aggregate match statistics
 
 Data table with information on businesses 
 
-* [yelp_academic_dataset_business.csv]
-
-(https://s3.amazonaws.com/stat.184.data/Yelp/yelp_academic_dataset_business.csv)
+* [yelp_academic_dataset_business.csv](https://s3.amazonaws.com/stat.184.data/Yelp/yelp_academic_dataset_business.csv)
 
 Individual Yelp reviews 
 
@@ -22,9 +20,7 @@ Individual Yelp reviews
 
 Individual Yelp reviews without text (just a smaller file)
 
-* [yelp_academic_dataset_reviews_no_text.csv]
-
-(https://s3.amazonaws.com/stat.184.data/Yelp/yelp_academic_dataset_reviews_no_text.csv)
+* [yelp_academic_dataset_reviews_no_text.csv](https://s3.amazonaws.com/stat.184.data/Yelp/yelp_academic_dataset_reviews_no_text.csv)
 
 User data 
 
