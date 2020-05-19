@@ -5,7 +5,7 @@ Schedule is subject to change as the semester progresses. Check back frequently 
 Homework is due at the beginning of the next Wednesday's class at 10:10am, unless otherwise stated.
 “DC” is short for Data Computing, the course textbook
 
-### Week 1: Jan 9
+### Week 1: May 18-22
 * Introductions
 * Syllabus
 * R & RStudio
